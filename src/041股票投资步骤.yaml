@@ -60,7 +60,7 @@ $schema: Slideshow
             对齐: 居左 # 居左 居中 居右
 
         - 图片:
-            路径: https://static.cleword.cn/uploads/1a9915c1/-NUP56gm8rhjIdhi2ydIb.png
+            路径: https://static.cleword.cn/uploads/c90e2613/2J_pn7I0ZPa5anGf_sM00.webp.png
             尺寸: 5 # 范围1~7
             对齐: 居中
         
