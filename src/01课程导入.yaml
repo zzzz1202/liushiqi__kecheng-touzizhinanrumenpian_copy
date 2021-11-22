@@ -72,6 +72,7 @@ $schema: Dialog
         - 大家还记得什么是微分吗？
 
     - 单选:
+        答题方头像: https://static.cleword.cn/uploads/1a9915c1/orvadlPd_uViXMiwYzQR0.png
         选项:
           - 嗯嗯，这个我记得
           - emm，不太记得了
