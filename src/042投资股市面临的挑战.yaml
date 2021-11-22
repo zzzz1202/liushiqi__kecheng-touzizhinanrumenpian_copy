@@ -29,7 +29,7 @@ $schema: Slideshow
         
         
         - 图片:
-            路径: 
+            路径: https://static.cleword.cn/uploads/c90e2613/ewDbgWf1hFBV9dqIhX4RA.webp.png
             尺寸: 5 # 范围1~7
             对齐: 居中
         - 文本:
@@ -44,7 +44,7 @@ $schema: Slideshow
         - 布局:
               可视宽度: 小
         - 文本:
-            内容: ⚠️ 挑战之二 判断风险
+            内容: 🎈2、线性和非线性
             尺寸: 7 # 范围1~7
             字宽: 7 # 范围1~7
             对齐: 居中 # 居左 居中 居右
