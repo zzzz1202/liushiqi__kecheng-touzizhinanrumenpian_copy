@@ -186,11 +186,11 @@ $schema: Dialog
         答题方头像: https://static.cleword.cn/uploads/1a9915c1/orvadlPd_uViXMiwYzQR0.png
         选项:
           - 好的！再见！
-
-
-
     - 撒花: 
     
-    - End:
+
+    - 跳转: 06结束页
+    
+  
 
 
