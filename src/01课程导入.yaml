@@ -16,25 +16,19 @@ $schema: Dialog
     - 发言: 
         谁: 小琦
         说: 
-        - hi你好，我是小琦，本节课的内容由我和我的两个好朋友一起为你呈现。点击下面头像，交个朋友吧！
+        - hi你好，我是小琦，本节课的内容由我和我的朋友小沈来为你呈现。点击下面头像，交个朋友吧！
         
     - Figures:
       - avatar: https://static.cleword.cn/uploads/1a9915c1/orvadlPd_uViXMiwYzQR0.png
         name: 小琦
-        title: 5年+经验投资者
-        summary: 坚信时间的力量，在投资中成长
+        title: 一名数学兴趣爱好者
+        summary: |
         details: |
-        
-      - avatar: https://static.cleword.cn/uploads/1a9915c1/n9HZ9ljKRLJYk7mv0jkPY.png
-        name: 阿花
-        title: 喜欢听人推荐股票的投资新人
-        summary: 想要多赚钱来买买买！
-        details: |
-        
+               
       - avatar: https://static.cleword.cn/uploads/1a9915c1/8rlbU6F8UZHM6_MHlxXgR.png
         name: 小沈
-        title: 一个朴实的打工人，存钱很厉害
-        summary: 希望找到最保险的投资方法。
+        title: 苦逼学生党，在各类中课程中艰难求生
+        summary: |
         details: |
 
     
