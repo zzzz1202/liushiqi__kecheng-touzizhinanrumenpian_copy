@@ -93,7 +93,7 @@ $schema: Slideshow
             
         - 图片:
             路径: https://static.cleword.cn/uploads/c90e2613/XMihJZG4uOz53eUEb7_vq.webp.png 
-            尺寸: 5 # 范围1~7
+            尺寸: 4 # 范围1~7
             对齐: 居中 
         - 文本:
             内容: 
