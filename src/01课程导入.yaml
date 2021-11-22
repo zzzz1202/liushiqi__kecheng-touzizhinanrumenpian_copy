@@ -5,12 +5,8 @@ $schema: Dialog
 
   人物列表:
     - 姓名: 小琦
-      地址: https://static.cleword.cn/uploads/1a9915c1/orvadlPd_uViXMiwYzQR0.png
-      
-    - 姓名: 阿花
       地址: https://static.cleword.cn/uploads/1a9915c1/n9HZ9ljKRLJYk7mv0jkPY.png
-      方向: right
-      
+            
     - 姓名: 小沈
       方向: right
       地址: https://static.cleword.cn/uploads/1a9915c1/8rlbU6F8UZHM6_MHlxXgR.png
