@@ -32,7 +32,7 @@ $schema: Dialog
         - |    
               
               例如：
-              图片: https://static.cleword.cn/uploads/1a9915c1/MnshT22ww0oMOsBCkNw1l.gif
+              - 图片: https://static.cleword.cn/uploads/1a9915c1/MnshT22ww0oMOsBCkNw1l.gif
               是三阶微分方程
         
     - 发言: 
